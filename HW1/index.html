@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="box">
+      <h1>Sign Up</h1>
+
+      <form action="#" method="post">
+        <div class="row">
+          <label for="firstName">
+            <input id="firstName" name="firstName" type="text" placeholder="First Name" required>
+          </label>
+
+          <label for="lastName">
+            <input id="lastName" name="lastName" type="text" placeholder="Last Name" required>
+          </label>
+        </div>
+
+        <label for="mobile">
+          <input id="mobile" name="mobile" type="tel" placeholder="Mobile Number" required>
+        </label>
+
+        <label for="email">
+          <input id="email" name="email" type="email" placeholder="Email Address" required>
+        </label>
+
+        <div class="row">
+          <label for="password">
+            <input id="password" name="password" type="password" placeholder="Password" minlength="6" required>
+          </label>
+
+          <label for="confirmPassword">
+            <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Confirm Password" minlength="6" required>
+          </label>
+        </div>
+
+        <div class="agree">
+          <input id="agree" name="agree" type="checkbox" required>
+          <div class="agree-copy">
+            <label for="agree" class="agree-title">I Agree</label>
+            <p class="agree-note">
+              By clicking <a href="#">Register</a>, you agree to the
+              <a href="#">Terms and Conditions</a> set out by this site, including our Cookie Use.
+            </p>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn primary" type="submit">Register</button>
+          <button class="btn success" type="button">Sign In</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
